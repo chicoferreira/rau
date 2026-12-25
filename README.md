@@ -94,6 +94,18 @@ Each project below opens directly in the web version. They also appear under **F
 
 More examples can be found in [`projects/`](projects).
 
+### XorDev shaders
+
+These six projects adapt the shaders in XorDev’s [Quasar](https://x.com/XorDev/status/2136168950535012642) and [Math is beautiful](https://x.com/XorDev/status/2135570031555514519) videos. Each uses a single WGSL file and a full-screen triangle. Open the shader’s uniform in the inspector to adjust it live.
+
+| [Quasar](projects/quasar) | [3D Fire](projects/3d-fire) | [Sonata](projects/sonata) |
+| --- | --- | --- |
+| ![Quasar](projects/quasar/thumbnail.png) | ![3D Fire](projects/3d-fire/thumbnail.png) | ![Sonata](projects/sonata/thumbnail.png) |
+| **[Maelstrom](projects/maelstrom)** | **[Blackhole](projects/blackhole)** | **[Quantum](projects/quantum)** |
+| ![Maelstrom](projects/maelstrom/thumbnail.png) | ![Blackhole](projects/blackhole/thumbnail.png) | ![Quantum](projects/quantum/thumbnail.png) |
+
+From the repository root, run `rau open projects/quasar` or `cargo run --release -- open projects/quasar`. Add `--focused` to hide the editor and press **Esc** to bring it back. In **Uniforms → Quasar**, set `variant` from 0 to 8 to try the [nine versions](projects/quasar/README.md).
+
 ## Getting started
 
 ### In the browser
